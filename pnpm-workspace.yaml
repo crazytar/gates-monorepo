@@ -1,10 +1,20 @@
 packages:
   - "packages/**"
   - "apps/*"
-
+  - "tooling/*"
+# Define a catalog of version ranges.
+catalog:
+  "better-auth": "latest"
+  "@better-auth/expo": "latest"
+  "@gluestack-ui/core": "latest"
+  "@gluestack-ui/utils": "latest"
+  "zod": "latest"
+  "nativewind": "rc"
 allowBuilds:
+  "@prisma/engines": false
   "@tailwindcss/oxide": false
   esbuild: false
+  prisma: false
 minimumReleaseAgeExclude:
   - expo-auth-session@57.0.17
   - expo-constants@57.0.24

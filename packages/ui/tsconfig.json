@@ -1,0 +1,10 @@
+{
+  "extends": "@repo/typescript/react-library.json",
+  "compilerOptions": {
+    "paths": {
+      "@gluestack/*": ["./components/ui/*"]
+    }
+  },
+  "include": ["components/ui/**/*", "components/custom/**/*", "nativewind-env.d.ts"],
+  "exclude": ["node_modules"]
+}

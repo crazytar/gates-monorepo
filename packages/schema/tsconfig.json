@@ -1,0 +1,10 @@
+{
+  "extends": "@repo/typescript/base.json",
+  "compilerOptions": {
+    "paths": {
+      "@repo/schema/*": ["./*"]
+    }
+  },
+  "include": ["./", "./models", "./utils"],
+  "exclude": ["node_modules"]
+}

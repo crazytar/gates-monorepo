@@ -5,3 +5,8 @@ dist
 build
 .next
 .expo
+.env
+# agent skills
+/.agents/
+/.agent/
+/.codestudio/

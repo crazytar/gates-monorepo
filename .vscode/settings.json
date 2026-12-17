@@ -1,3 +1,28 @@
 {
-  "workbench.colorTheme": "Kimbie Dark"
+  "workbench.colorTheme": "Dark Modern",
+  "tailwindCSS.experimental.classRegex": [["tva\\((([^()]*|\\([^()]*\\))*)\\)", "[\"'`]([^\"'`]*).*?[\"'`]"]],
+
+  "editor.formatOnSave": true,
+  "editor.formatOnPaste": false,
+
+  "eslint.validate": ["react", "html", "javascript", "typescript"],
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "files.exclude": {
+    "node_modules/": true,
+    "*/node_modules/": true,
+    "**/node_modules/": true,
+    "/.next": true
+    // "public/": true
+  },
+
+  "prettier.printWidth": 120,
+  "prettier.useTabs": false,
+  "prettier.trailingComma": "es5",
+  "prettier.bracketSpacing": true,
+  "prettier.bracketSameLine": true,
+  "prettier.tabWidth": 2,
+  "prettier.semi": true,
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  }
 }
