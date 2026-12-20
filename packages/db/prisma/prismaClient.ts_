@@ -1,0 +1,23 @@
+import { PrismaClient } from "../generated/prisma/client";
+import { PrismaPg } from "@prisma/adapter-pg";
+
+const adapter = new PrismaPg({
+  connectionString: process.env.POSTGRES_URL as string,
+});
+export const prisma = new PrismaClient({
+  adapter,
+  //   log: ["query", "info", "warn", "error"],
+})
+  // Extension 1: Logging - measures query execution time
+  .$extends({
+    query: {
+      $allModels: {
+        async $allOperations({ model, operation, args, query }) {
+          const start = Date.now();
+          const result = await query(args);
+          console.log(`[PRISMA REQUEST TOOK] ${model}.${operation}: ${Date.now() - start}ms`);
+          return result;
+        },
+      },
+    },
+  });

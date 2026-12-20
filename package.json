@@ -1,28 +1,26 @@
 {
   "name": "gates-monorepo",
-  "version": "0.1.0",
+  "version": "1.1.0",
   "license": "MIT",
   "private": true,
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "lint": "turbo lint",
+    "typecheck": "turbo typecheck"
+  },
   "devDependencies": {
-    "@types/react": "^19.3.3",
-    "@types/react-dom": "^19.3.0",
-    "clsx": "^2.1.1",
     "dotenv-cli": "^11.1.0",
     "eslint": "^10.16.0",
     "prettier": "^3.10.1",
     "prettier-plugin-tailwindcss": "^0.8.1",
-    "tailwind-merge": "^3.7.1",
-    "tailwindcss": "^4.3.5",
     "tsx": "^4.23.15",
-    "typescript": "^6.0.3"
+    "turbo": "^2.11.17"
   },
-  "resolutions": {
-    "react": "^19",
-    "react-native": "^0.99"
-  },
-  "dependencies": {
-    "@hookform/resolvers": "^7.0.10",
-    "react-hook-form": "^7.92.0",
-    "zod": "^4.6.7"
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "^12"
+    }
   }
 }

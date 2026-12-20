@@ -5,14 +5,11 @@
   "exports": {
     ".": "./index.ts"
   },
-  "scripts": {
-    "check-types": "tsc --noEmit"
-  },
   "dependencies": {
     "zod": "catalog:"
   },
   "devDependencies": {
-    "@repo/typescript": "workspace:*",
+    "@repo/typescript-config": "workspace:*",
     "typescript": "^6"
   }
 }

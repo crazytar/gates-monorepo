@@ -9,26 +9,23 @@
   },
   "devDependencies": {
     "@repo/eslint": "workspace:*",
-    "@repo/typescript": "workspace:*",
-    "class-variance-authority": "^0.7.1"
-  },
-  "dependencies": {
-    "@gluestack-ui/core": "catalog:",
-    "@gluestack-ui/utils": "catalog:",
-    "lucide-react": "^1.74.0",
+    "@repo/typescript-config": "workspace:*",
+    "class-variance-authority": "^0.7.1",
+    "expo": "catalog:",
     "nativewind": "catalog:",
-    "react-native-safe-area-context": "latest"
+    "typescript": "catalog:"
   },
   "peerDependencies": {
-    "expo": ">=54.0.0",
-    "nativewind": "catalog:",
-    "react": ">=19.2.0",
-    "react-dom": ">=19.2.0",
-    "react-native": ">=0.86"
+    "react": "catalog:",
+    "react-native": "catalog:"
   },
-  "types": "./index.ts",
   "exports": {
     "./globals.css": "./globals.css",
-    ".": "./index.ts"
+    "./shared": "./components/shared/index.ts"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^3.7.3",
+    "tailwind-variants": "^4.1.0"
   }
 }

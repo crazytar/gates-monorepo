@@ -1,0 +1,32 @@
+{
+  "name": "@repo/db",
+  "version": "1.0.0",
+  "description": "",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "scripts": {
+    "prisma: reset": "pnpm exec prisma db push --force-reset",
+    "prisma: generate": "pnpm exec prisma generate",
+    "prisma:seed": "pnpm exec prisma db seed",
+    "prisma:push": "pnpm exec prisma db push",
+    "prisma: migrate": "pnpm prisma migrate dev --name add-better-auth"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@prisma/adapter-pg": "catalog:prisma",
+    "@prisma/client": "catalog:prisma",
+    "dotenv": "latest",
+    "pg": "latest",
+    "prisma": "catalog:prisma"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "@types/pg": "latest",
+    "tsx": "latest",
+    "typescript": "latest"
+  }
+}
